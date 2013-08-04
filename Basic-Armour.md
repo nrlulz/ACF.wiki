@@ -19,5 +19,9 @@ Making useful armour in ACF is easy: pick big objects to get more health, and ma
 The armour tool has a slider for armour thickness, measured in mm.  When you shoot an object with the tool, it automatically changes the weight of the object to give it the armour thickness that you put on the slider.  You can use this to quickly make armour capable of stopping bullets with a precise piercing value.
 The armour tool also has another slider, called ductility.  This is a more advanced value that can make very effective armours.  If you want to know more, read the intermediate armour wiki-page.
 
+## Weight classes
+The most important aspect of an armoured vehicle is its weight.  The weight is a good way of knowing how much armour and firepower a vehicle has, and makes it easy to pair up vehicles for combat.  If you make a very heavy vehicle, people may refuse to fight it because it will be too powerful.
+Some servers impose weight classes: the minimum and maximum weight values a vehicle should have to be considered 'legal'.  Most places consider 20-ton tanks to be light, 40-tons to be medium, and 60-tons to be heavy.  To make sure you can use your vehicle to fight fairly, build it within the weight classes provided by your server.
+
 ## Questions? visit the [Armour FAQ](Armour-FAQ).
 ## Want more? visit the [Intermediate Armour tutorial](Intermediate-Armour).
