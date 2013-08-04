@@ -26,10 +26,10 @@ Covers basic ammo creation, linking, wiring, activation of ammo. It should also 
 Covers pros/cons/differences/roles for weapon types and ammo types, tracers, colored tracers, ballistics (drop, drag, dead-on vs angled impacts, ricochets), refilling
 
 **[Armour Basics](https://github.com/nrlulz/ACF/wiki/Basic-Armour)**
-Covers RHA, HP, weight, basic acf armor tool usage.
+Learn how to make an armoured vehicle with this basic guide, covering how armour works, how it reacts to damage, and how to use it to protect yourself.
 
 **[Intermediate Armour](https://github.com/nrlulz/ACF/wiki/Intermediate-Armour)**
-Covers ductility pros/cons/usage, tank armor (common relative armor distributions, angled armor), effectiveness of AP and HE vs RHA and HP
+This guide follows on from the basic guide and covers armour ductility, sloped armour, ricochets and successful armour layouts.
 
 **Weapon/Armor FAQ**
 Covers weapon not firing, brittle armor, refill not working
