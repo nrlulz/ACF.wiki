@@ -1,4 +1,4 @@
-**External links**
+**[External Links](https://github.com/nrlulz/ACF/wiki/External-Links)**
 links to various YT tutorials / combat videos / etc
 
 **Installation tutorial**
