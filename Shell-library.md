@@ -1,4 +1,5 @@
 ### This page presents the different kinds of shell provided by ACF, what their effects are, and how to use them to win battles.
+TODO: write properly
 
 ## Speed
 fast shells ricochet more.  slow shells are harder to aim.  slow shells can be arced to defeat pancakes.  fast shells can tear apart non-pancake.
