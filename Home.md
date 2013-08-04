@@ -31,6 +31,9 @@ Learn how to make an armoured vehicle with this basic guide, covering how armour
 **[Intermediate Armour](https://github.com/nrlulz/ACF/wiki/Intermediate-Armour)**
 This guide follows on from the basic guide and covers armour ductility, sloped armour, ricochets and successful armour layouts.
 
+**[Shell Library](Shell-Library)**
+Covers all the different types of ammunition that ACF provides, and how to effectively use them against targets.
+
 **Weapon/Armor FAQ**
 Covers weapon not firing, brittle armor, refill not working
 
