@@ -3,6 +3,8 @@
 
 ### This tutorial continues from the principles in the [Intermediate Armour tutorial](Intermediate-Armour).  If you haven't read that first, you might miss some important context.
 
+## Sloping v2: slope vs weight
+
 ## Layering
 ### applique
 ### spaced
