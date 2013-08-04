@@ -47,5 +47,5 @@ TODO: get someone who uses boats to fill this in.
 ### Aircraft: bombers, fighters, orbiters
 Aircraft battle in a more dynamic environment than tanks, and need different considerations when armoured.  Dogfighters might choose to have the thickest armour at the rear of the aircraft, to protect against chasing aircraft.  Bombers might choose to have heavy floors to protect from surface-to-air fire.  Surface-attack planes will take the most fire when flying towards the target, so they may have thick frontal surfaces to absorb this fire.  Aircraft which orbit the battlefield might choose to have heavily armoured sides: fire is less likely to come from the edges of the battlefield then the center of it.
 
-# Questions? visit the [Basic Armour tutorial](Basic-Armour), or read the [FAQ](Armour-FAQ).
-# Want more? visit the [Advanced Armour guide](Advanced-Armour).
+## Questions? visit the [Basic Armour tutorial](Basic-Armour), or read the [FAQ](Armour-FAQ).
+## Want more? visit the [Advanced Armour guide](Advanced-Armour).
