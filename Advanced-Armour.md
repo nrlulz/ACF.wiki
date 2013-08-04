@@ -12,6 +12,7 @@
 
 ## Abusing ACF for fun and profit:
 ### infinite-length eRHA quirk
+### constant thickness value
 ### ceramic studs: AKA teardrop collection devices
 ### Layering lvl 2: intersections (aka how to be a total asshole)
 
