@@ -7,7 +7,6 @@ Covers what svn link to use, or using the download zip button. People who don't 
 **E2 Functions**
 Lists all ACF related E2 functions, with a description, expected inputs, and expected outputs.
 
-
 ### Mobility
 **The very basics mobility walkthrough**
 Covers linking and orientation, wiring and expected input values. It should also use specific examples for the user to follow along with.
@@ -26,10 +25,10 @@ Covers basic ammo creation, linking, wiring, activation of ammo. It should also 
 **Intermediate article on weapons**
 Covers pros/cons/differences/roles for weapon types and ammo types, tracers, colored tracers, ballistics (drop, drag, dead-on vs angled impacts, ricochets), refilling
 
-**The very basics of armor walkthough**
+**[Armour Basics](https://github.com/nrlulz/ACF/wiki/Basic-Armour)**
 Covers RHA, HP, weight, basic acf armor tool usage.
 
-**Intermediate article on armoring**
+**[Intermediate Armour](https://github.com/nrlulz/ACF/wiki/Intermediate-Armour)**
 Covers ductility pros/cons/usage, tank armor (common relative armor distributions, angled armor), effectiveness of AP and HE vs RHA and HP
 
 **Weapon/Armor FAQ**
