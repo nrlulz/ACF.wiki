@@ -1,3 +1,5 @@
+TODO: pictures of armour tool (screen and gui), pictures of bad armour and good armour.
+
 ## What is armour?
 In ACF, every object which moves can be destroyed.  Every object also has a resistance against being destroyed - This is proportional to its size and weight.  When the object takes damage - from a bullet hitting it, an explosion catching it or other ACF damage events - its ability to deflect and survive hits is reduced.  When it takes too much damage, it is removed from combat.
 
