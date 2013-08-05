@@ -8,7 +8,7 @@ Covers what svn link to use, or using the download zip button. People who don't 
 Lists all ACF related E2 functions, with a description, expected inputs, and expected outputs.
 
 ### Mobility
-**The very basics mobility walkthrough**
+**[Mobility Basics](https://github.com/nrlulz/ACF/wiki/Mobility-Basics)**
 Covers linking and orientation, wiring and expected input values. It should also use specific examples for the user to follow along with.
 
 **Intermediate article on mobility nuances**
