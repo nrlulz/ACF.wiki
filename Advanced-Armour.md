@@ -1,5 +1,5 @@
 ## Hi!  I'm not a total expert on ACF, but this is what I know.  If you know anything else, please add!
-
+###Hi this is red.  I'll add what should be released.  Some things shouldn't be public knowledge.
 
 ### This tutorial continues from the principles in the [Intermediate Armour tutorial](Intermediate-Armour).  If you haven't read that first, you might miss some important context.
 
@@ -12,12 +12,16 @@ Often, a well-balanced tank will incorporate heavy frontal armor which is sloped
 
 ## Layering
 ### applique
+One can add armor plates over existing vehicles to increase their weight class and protection easily, as a stop-gap for making a new vehicle.  For instance a 10 ton could have another 2.5 tons added, and become a 12.5-ton tank.  Note that the transmission, engine, and suspension have to be able to take this added weight.
 ### spaced
+By adding a layer of thin, spaced plate away from the tank's hull, high explosive shells can be detonated further out.  While this adds a weight penalty, it can help decrease the effect of these shells.  Note that this does nothing against AP/APHE, and has only helps against the damage from HEAT--the HEAT slugs will still penetrate almost exactly as easily.
 ### composite
+Layering certain varying types of armor can have different effects, either of thickness or shape or spacing.  Experiment with it and see!
 ### ricochet gutter
+Making sharply angled plates, spaced from your hull, that deflect shells away from the vehicle can spare you some direct impacts from HE and HEAT rounds.
 ### bullet heatsink
 
-## Abusing ACF for fun and profit:
+## Abusing ACF for fun and profit: Don't.
 ### infinite-length eRHA quirk
 ### constant thickness value
 ### ceramic studs: AKA teardrop collection devices
