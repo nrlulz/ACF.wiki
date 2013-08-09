@@ -14,3 +14,6 @@ Antiaircraft vehicles, APCs, IFVs, and dedicated urban combat/antimech vehicles 
 
 Aircraft often rely on a combination of a quick-firing armament for strafing light targets and the top armor of heavier targets, and a low-velocity round with a lot of explosive and penetrative punch to pick off tanks and heavy vehicles.  The fast-firing armament of such a vehicle is also useful for defense against other aircraft.  They are immune to infantry because of their speed and range, and therefore do not need a dedicated anti-infantry weapon.
 
+#Types of weapons
+##Cannon
+The cannon fires a small, high velocity shell far and accurately.  
