@@ -17,6 +17,8 @@ Covers power vs torque, engine torque vs clutch rating, gear ratios and how it a
 **Mobility FAQ**
 Covers common problems such as no acceleration, stuttery acceleration, overtorqued gearboxes, backwards clutching inputs, braking spaz, engine not functioning due to changed weight, etc.
 
+**[Engine Library](https://github.com/nrlulz/ACF/wiki/Engine-Library)**
+Descriptions of the various engine types available.
 
 ### Combat
 **The very basics weapon walkthrough**
