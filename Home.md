@@ -39,6 +39,9 @@ This guide follows on from the basic guide and covers armour ductility, sloped a
 **[Advanced Armour](wiki/Advanced-Armour)**
 Learn how to use armour to its fullest effects.  Abuse ductility, ricochets and tactics to become untouchable.
 
+**[Armour FAQ](wiki/Armour-FAQ)**
+Having trouble with armour?  Look here to find answers to frequent problems and find places to get help with your own.
+
 **[Shell Library](wiki/Shell-Library)**
 Covers all the different types of ammunition that ACF provides, and how to effectively use them against targets.
 
