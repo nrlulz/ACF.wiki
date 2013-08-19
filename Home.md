@@ -14,6 +14,9 @@ Covers linking and orientation, wiring and expected input values. It should also
 **Intermediate article on mobility nuances**
 Covers power vs torque, engine torque vs clutch rating, gear ratios and how it affects torque/speed, effect of wheel size, clutching techniques, effect of vehicle power:weight, explanation/usage/pros/cons of cvt
 
+**Intermediate article on combat mobility**
+Covers construction and setup of common tank mobility (single/dual engine, brake turns, in place turning)
+
 **Mobility FAQ**
 Covers common problems such as no acceleration, stuttery acceleration, overtorqued gearboxes, backwards clutching inputs, braking spaz, engine not functioning due to changed weight, etc.
 
