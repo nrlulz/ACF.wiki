@@ -24,11 +24,6 @@ Covers common problems such as no acceleration, stuttery acceleration, overtorqu
 Descriptions of the various engine types available.
 
 ### Combat
-**The very basics weapon walkthrough**
-Covers basic ammo creation, linking, wiring, activation of ammo. It should also use specific examples for the user to follow along with.
-
-**Intermediate article on weapons**
-Covers pros/cons/differences/roles for weapon types and ammo types, tracers, colored tracers, ballistics (drop, drag, dead-on vs angled impacts, ricochets), refilling
 
 **[Armour Basics](https://github.com/nrlulz/ACF/wiki/Basic-Armour)**
 Learn how to make an armoured vehicle with this basic guide, covering how armour works, how it reacts to damage, and how to use it to protect yourself.
@@ -42,11 +37,17 @@ Learn how to use armour to its fullest effects.  Abuse ductility, ricochets and 
 **[Armour FAQ](wiki/Armour-FAQ)**
 Having trouble with armour?  Look here to find answers to frequent problems and find places to get help with your own.
 
+**The very basics weapon walkthrough**
+Covers basic ammo creation, linking, wiring, activation of ammo. It should also use specific examples for the user to follow along with.
+
+**Intermediate article on weapons**
+Covers pros/cons/differences/roles for weapon types and ammo types, tracers, colored tracers, ballistics (drop, drag, dead-on vs angled impacts, ricochets), refilling
+
+**Weapon FAQ**
+Covers weapon not firing, refill not working, why bullets don't fly fast...
+
 **[Shell Library](wiki/Shell-Library)**
 Covers all the different types of ammunition that ACF provides, and how to effectively use them against targets.
-
-**Weapon/Armor FAQ**
-Covers weapon not firing, brittle armor, refill not working
 
 **Combat Guidelines**
 Covers common building etiquette such as non-intersecting internals, weight classes, no auto-aimers, etc. Stress that these are just guidelines for fair and balanced play.
