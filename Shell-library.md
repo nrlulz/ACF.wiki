@@ -1,5 +1,4 @@
 ### This page presents the different kinds of shell provided by ACF, what their effects are, and how to use them to win battles.
-TODO: write properly
 
 ## Speed
 Fast shells make it easier to hit your target, but they have a larger chance of bouncing off sloped armour.  Slow shells make it more difficult to hit targets - especially moving ones - because you need to account for gravity and movement, but they come with advantages.  Slower shells use less space for propellant, so your shell can become more powerful.  Slow shells can be fired at a higher angle, meaning they fall onto the target at a higher angle too.  This makes them very effective against sloped armour and 'pancake' tanks.  Fast, piercing shells can tear apart unsloped armour.
