@@ -38,6 +38,7 @@ You should always be facing your front, which, by now, should have a fuckton of 
 I've heard of people weighing their bases 10k and turret bases 2x of the gun weight and i think to myself "what the fuck?". The thing is, you don't need so much! All you need is usually 4t base in the most extreme situation for a 40t tank, and 1/5th of the gun's weight as your turret base. Yes, it sounds insane, but if you add some advanced ballsockets, you'll be juuuuuuust fiiiiiine. This isn't much of an armoring tip, but it helps people get to their desired tonnage easier.
 ###Never armor your trackguards - Tanks only.
 If he wants to shoot your tracks, he'll do it with his god damn cannon. That extra 5-10mm you put on your trackguards won't save you from that, only from building your tank properly. Enough said.
+###Don't armor details, no one shoots those.
 ##In general, what should be going through your mind when you armor is this: "Will armoring this protect my acf components and/or my pod?"
 
 ##Appropriate armor for tonnage classes:
