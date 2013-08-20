@@ -65,4 +65,4 @@ Enough to resist 140mm shot(s) (320+ eff)
 
 ## Questions? visit the [Intermediate Armour tutorial](Intermediate-Armour), or read the [FAQ](Armour-FAQ).
 ## You know how to make ACF armour.  Now learn how to defeat it!  go to [Basic Weaponry](Basic-Weaponry)
-#And don't forget, Gmod tonnage =/= RL tonnage. Sure, the Abrams may be 60something tons, but in gmod it doesn't work
+#And don't forget, Gmod tonnage =/= RL tonnage. Sure, the Abrams may be 60something tons, but in gmod it doesn't work that way.
