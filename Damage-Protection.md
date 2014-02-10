@@ -12,6 +12,7 @@ DP is disabled by default and will not appear unless enabled in the user configu
 
 Creates a safezone called "airbase" between the coordinates (-500 -500 0) and (500 500 1000).
 Adding default at the end makes the safezone uneditable.  Only add default at the end when you're sure the safezone is perfect.
+You can use E2 to find map coordinates, or use a [measuring script](https://dl.dropboxusercontent.com/u/902553/Misc%20Files/DistanceMeasure.lua).
 
 
 **Remove a safezone with the command:**
