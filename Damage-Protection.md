@@ -1,3 +1,12 @@
+Damage Protection (aka DP) gives servers the ability to decide who gets to damage props using ACF (an admin panel is included to help with this). 
+
+DP is disabled by default and will not appear unless enabled in the user configuration.  You can do this with the following steps:
+* Open your ACF addon folder and go to the 'lua/acf/shared/' folder.
+* Find and open the acf_userconfig_example.lua file.
+* This file contains instructions on how to customize ACF's settings.
+* Follow the instructions in that file, and make sure "ACF.EnableDefaultDP = true" is included in your new user settings file.
+* DP will be enabled the next time your server is started or map is changed.
+
 **Add a safezone with the command:**
 > acf_addsafezone airbase -500 -500 0 500 500 1000 default
 
@@ -36,13 +45,15 @@ and npcs.
 * safe:  No damage is allowed.
 * none: All damage is allowed.
 
-Be aware: all of these modes rely on special ACF functions to work.  If you've added some other ACF addons, they might not comply with damage permission.
+'none' is the default mode, but this can be changed with acf_setpermissionmode.  If you put this command in server.cfg or autoexec.cfg, it will set the permission mode every time the server starts or the map is changed.
+
+Be aware: all of these modes rely on special ACF functions to work.  If you use any unofficial ACF addons, they might not comply with damage permission.
 
 
-**Set the DEFAULT permission mode with the command:**
+**Set the map's DEFAULT permission mode with the command:**
 > acf_setdefaultpermissionmode battle
 
-This sets the server to start with the battle mode enabled every time this map is played.
+This sets the server to start with the battle mode enabled, but *only* when this map is played.
 
 
 **Reload the permission modes with the command:**
