@@ -53,7 +53,7 @@ Be aware: all of these modes rely on special ACF functions to work.  If you use 
 **Set the map's DEFAULT permission mode with the command:**
 > acf_setdefaultpermissionmode battle
 
-This sets the server to start with the battle mode enabled, but *only* when this map is played.
+This sets the server to start with the battle mode enabled, but *only* when this map is played.  this is useful for servers which play on build maps and battle maps.
 
 
 **Reload the permission modes with the command:**
