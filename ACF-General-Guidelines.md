@@ -27,5 +27,5 @@ This page will show the official guidelines for balanced combat with ACF- you do
 
 -Don't use player tracking or any kind of radar/entity tracking 
 
--Fire control systems are fine, but keep it reasonable, don't make an auto-tracking 100% accurate orbital spergebeam.
+-Fire control systems are fine, but keep it reasonable, don't make an auto-tracking 100% accurate orbital spergebeam
 
