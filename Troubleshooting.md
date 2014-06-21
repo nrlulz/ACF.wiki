@@ -4,7 +4,7 @@ This page will list a few common problems with ACF and how to possibly remedy th
 
 ### Help! My guns won't fire!
 
-Don't lower the weight of acf guns or parent them, they will not function. You can however, parent ammo.
+Don't lower the weight of acf guns or parent them, they will not function. You can however, parent ammunition and fuel.
 
 Make sure your guns are linked to ammo and the Active of the ammo crates is set to 1. Ammo selection is done by this method, enabling certain crates will load that ammo.
 
