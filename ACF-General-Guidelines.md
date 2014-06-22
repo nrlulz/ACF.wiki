@@ -4,6 +4,7 @@ This page will show the official guidelines for balanced combat with ACF- you do
 -Since the introduction of clientside camera controller, there is now no disadvantage to camera control (the previous challenge between cam and non-cam was input lag), so the guidelines need to change accordingly to help balance it out. New pod guidelines:
 
 If your vehicle is cam controlled, you have a few options:
+
 -If you want to use a laid flat pod, you must possess a turret hole in the hull roof. This way, protecting your turret will be required unless you want to be blown to hell.
 -If you wish to use a vanilla seat (airboat jeep etc), it must reside only in the turret.
 -If you want no turret hole and a pod only in the hull, you must use an acf seat/breen chair that is upright with no more angle than 45 degrees.
