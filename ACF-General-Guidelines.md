@@ -3,8 +3,14 @@ This page will show the official guidelines for balanced combat with ACF- you do
 ### Building:
 -Since the introduction of clientside camera controller, there is now no disadvantage to camera control (the previous challenge between cam and non-cam was input lag), so the guidelines need to change accordingly to help balance it out. New pod guidelines:
 
--If your vehicle is cam controlled, you can use a vanilla pod only if it resides in the turret or you must use an acf seat upright with no more angle than 45 degrees. This will hopefully help the problem of faux turret tanks.
--If your vehicle is not camera controlled, you can still use any seat model.
+If your vehicle is cam controlled, you have a few options:
+-If you want to use a laid flat pod, you must possess a turret hole in the hull roof. This way, protecting your turret will be required unless you want to be blown to hell.
+-If you wish to use a vanilla seat (airboat jeep etc), it must reside only in the turret.
+-If you want no turret hole and a pod only in the hull, you must use an acf seat/breen chair that is upright with no more angle than 45 degrees.
+
+For NON camera control vehicles, you can use any seat model in the vehicle as they usually require to be in the turret regardless.
+
+
 
 -Don't clip any acf components or seats inside of each other, like seats inside of the gun, engine inside of ammo, and **joining engines at the crankshaft.** Stuff can touch, but not be inside each other. Remember, be wary of your main gun when it elevates, as the breech often moves down into the hull, which can clip components there.
 
