@@ -11,6 +11,8 @@ This page will show the official guidelines for balanced combat with ACF- you do
 
 -If you want no turret hole and a pod only in the hull, you must use an acf seat/breen chair that is upright with no more angle than 45 degrees.
 
+These changes will hopefully help eliminate overpowered faux turret tanks.
+
 For NON camera control vehicles, you can use any seat model in the vehicle as they usually require to be in the turret regardless.
 
 
