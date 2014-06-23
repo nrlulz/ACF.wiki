@@ -15,15 +15,18 @@ These changes will hopefully help eliminate overpowered faux turret tanks.
 
 For NON camera control vehicles, you can use any seat model in the vehicle as they usually require to be in the turret regardless.
 
-
+-All aircraft must use acf seat/breen chair.
 
 -Don't clip any acf components or seats inside of each other, like seats inside of the gun, engine inside of ammo, and **joining engines at the crankshaft.** Stuff can touch, but not be inside each other. Remember, be wary of your main gun when it elevates, as the breech often moves down into the hull, which can clip components there.
+
+-"Overlapping" is decided by the smallest possible interpretation, so there are no complaints or confusion.  Overlaps of 1-2% aren't considered a big deal.  If questionable ask admins.
 
 -Don't use setMass to control armor characteristics or circumvent your vehicle's total weight
 
 -Don't fading door your internal components
 
--Don't put anything under world
+-Don't put anything under world, use setang aim, spawners, etc.
+
 
 -Try to keep your weight reasonable, balance typically plateaus at 60 tons, after that and it will become a slugging match
 
