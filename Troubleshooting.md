@@ -27,7 +27,7 @@ Use as few props as you can. This will make your armor stronger and keep peoples
 
 Make sure you parent as much as you can, including your wire entities. Unweld them and parent them to a gate (but make sure those wire entities aren't getting information from the chip itself, it won't get that data anymore unless you weld it)
 
-Use as few wheels as you can, this is the laggiest part of a tank. There's no reason to have ten roadwheels, the max you should ever need is around 6-7 per side.
+Use as few wheels as you can, this is the laggiest part of a tank. There's no reason to have ten roadwheels per track, the max you should ever need is around 6-7 per side.
 
 ### Help! Shells are passing through my armor (but not penetrating)!
 
