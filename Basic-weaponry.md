@@ -21,3 +21,9 @@ The cannon fires a small, high velocity shell far and accurately. Used on contra
 The auto-loader is basically a cannon with 4-6 shells chambered. Once the shells are fired with the increased fire-rate, one must wait for a really, really long reload period.
 ##Machine Gun
 The MG fires a lot of tiny, weak bullets that hurt stuff. It is recommended to install these on almost everything, even if it's the weakest caliber, to provide yourself anti-infantry capabilities, exploiting weak spots, firing into gaps created by destroying armor and for a tiny damage boost.  
+##Heavy Machine Gun
+The heavy machine gun fires larger rounds with more explosive filler than the regular machine gun.  These can be seen as "lightweight autocannons" sacrificing muzzle velocity for size and weight.  They are useful for knocking out wheels, tracks, infantry, and soft targets.
+##Autocannon
+The "older brother" of the heavy machine gun, autocannons fire at a steady rate, with higher penetration and damage.  They are good for firing at aircraft and light vehicles.  The heavier autocannons, despite firing slower, do a surprisingly good amount of damage for their weight.
+##Howitzer
+These are used primarily for firing large shells relatively accurately at longer ranges.  They're more accurate than mortars, but less so than tank cannons or short cannons.  They can carry a good HE payload and have a modest muzzle velocity.
