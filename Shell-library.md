@@ -1,22 +1,22 @@
 ### This page presents the different kinds of shell provided by ACF, what their effects are, and how to use them to win battles.
 
 ## Speed
-Fast shells make it easier to hit your target, but they have a larger chance of bouncing off sloped armour.  Slow shells make it more difficult to hit targets - especially moving ones - because you need to account for gravity and movement, but they come with advantages.  Slower shells use less space for propellant, so your shell can become more powerful.  Slow shells can be fired at a higher angle, meaning they fall onto the target at a higher angle too.  This makes them very effective against sloped armour and 'pancake' tanks.  Fast, piercing shells can tear apart unsloped armour.
+Fast shells make it easier to hit your target, but they have a larger chance of bouncing off sloped armour.  Slow shells make it more difficult to hit targets - especially moving ones - because you need to account for gravity and movement, but they come with advantages.  Slower shells use less space for propellant, so your shell can become more powerful.  Slow shells can be fired at a higher angle, meaning they fall onto the target at a higher angle too.  This makes them very effective against sloped armour and 'pancake' tanks.  Fast, piercing shells can tear apart unsloped armour.  Heavy shells do more damage versus all types of armor than light ones.
 
 ## Armour Piercing (AP)
-AP shells only pierce through armour.  This makes them extremely effective against ductile armour, but bad against brittle armour.  AP shells are best used to snipe critical components within a vehicle.
+AP shells only pierce through armour.  This makes them extremely effective against ductile armour, but bad against brittle armour.  AP shells are best used to snipe critical components within a vehicle.  They are also good for "battering" very thick armor apart.
 
 ## Armour Piercing, High Explosive (APHE)
 APHE acts like an AP shell until it meets armour that it can't pierce - then it explodes.  APHE combines AP and HE behaviour, but is less potent than either one.  APHE will not pierce brittle armour, but it will kill it.  Very useful against spaced and composite armours as the explosion will occur between the plates and tear it apart.  Bad against very ductile and low-armoured vehicles unless you target critical components - the shell will pass straight through the vehicle without exploding.
 
 ## High Explosive (HE)
-HE explodes on contact without piercing at all, however these shells carry a lot more explosive power than APHE and HEAT.  These shells are bad against ductile armour (which is for use against explosions), but very good against brittle armour which will be quickly shattered by the blast.
+HE explodes on contact without piercing at all, however these shells carry a lot more explosive power than APHE and HEAT.  These shells are bad against ductile armour (which is for use against explosions), but very good against brittle armour which will be quickly shattered by the blast.  High explosive is good for hitting wheels or other vulnerable, small components.  It is defeated often by spaced armor that will sacrifice itself to set off the HE charge further out from the tank, decreasing its effect.
 
 ## High Explosive, Anti-Tank (HEAT)
-HEAT shells explode on contact, before releasing a small bullet which proceeds to pierce the armour.  These shells can have similar piercing ability to AP, but they must sacrifice a lot of shell speed to do so.   HEAT is much less explosive than HE.  The piercing bullet is tiny, therefore it does tiny health damage.  However it ignores armour slope and therefore never ricochets, making it very useful against sloped, pancake and complex armours.
+HEAT shells explode on contact, before releasing a small bullet which proceeds to pierce the armour.  These shells can have similar piercing ability to AP, but they must sacrifice a lot of shell speed to do so.   HEAT is much less explosive than HE.  The piercing bullet is tiny, therefore it does tiny health damage.  However it ignores armour slope and therefore never ricochets if the shell detonates, making it very useful against sloped, pancake and complex armours.  Layered and spaced armor can easily defeat HEAT.
 
 ## Hollow Point (HP)
-HP shells are like APHE shells but with no explosion.  They have low piercing ability but apply a large pushing force when they flatten against armour.  These can be used against light vehicles to throw them around.  They're mostly unused, but can be fun.
+HP shells are like APHE shells but with no explosion.  They have low piercing ability but apply a large pushing force when they flatten against armour.  These can be used against light vehicles to throw them around.  They're mostly unused, but can be hilarious...
 
 ## Smoke (SM)
 SM has very low explosive power, but releases a large obscuring smoke cloud.  Use this smoke tactically to hide yourself while you move, to reduce enemy accuracy or more.
