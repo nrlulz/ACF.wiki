@@ -1,5 +1,5 @@
 ## Hi!  I'm not a total expert on ACF, but this is what I know.  If you know anything else, please add!
-###Hi this is red.  I'll add what should be released.  Some things shouldn't be public knowledge.
+### Hi this is red.  I'll add what should be released.  Some things shouldn't be public knowledge.
 
 ### This tutorial continues from the principles in the [Intermediate Armour tutorial](Intermediate-Armour).  If you haven't read that first, you might miss some important context.
 
@@ -24,24 +24,24 @@ Fragile armour is weak to explosions, and ductile armour is weak to piercing.  W
 All of the armouring schemes discussed so far are concerned with mitigating direct hits.  Armour also exists which makes use of ricochets to negate damage.  Making sharply angled plates spaced from your hull which deflect shells away from the vehicle can spare you some direct impacts from HE and HEAT rounds.  The same concept can be applied within a vehicle's hull to ricochet penetrating shots away from critical components.
 
 ## Armoring tips&tricks! 
-####These are mostly for tanks, but they can be applied anywhere.
-####Most of there are for getting the most out of your contraption by saving weight.
-###Effective Plating(?)
+#### These are mostly for tanks, but they can be applied anywhere.
+#### Most of there are for getting the most out of your contraption by saving weight.
+### Effective Plating(?)
 A single, big plate, is usually better than a bunch of small ones. The reason behind this is, if you use alot of small plates to make up your glacis/turret front, for example, a skilled player will notice this and direct all of his fire to a single plate, thus making the rest of the plates useless, since a bunch of smaller ones provide less health than a bigger plate.
-###Your turret sides don't need so much armor & ductility!
+### Your turret sides don't need so much armor & ductility!
 Most of the time when you're fighting other people, be it either a 1v1 or a deathmatch (rip server), you'll always be facing the turret at the general direction of the enemy. So unless some asshole gets behind you or to your sides (where he'd shoot your side armor anyway), you'd only need a dozen mm of armor (30 or so) to resist possible small arms fire from people's coaxial MGs or, if the server has them, infantry weapons.
-###Always armor your top in such a way to bounce glancing shots at 15 degrees and ALWAYS, ALWAYS give it -99 ductility.
+### Always armor your top in such a way to bounce glancing shots at 15 degrees and ALWAYS, ALWAYS give it -99 ductility.
 "-99 ductility? Woah, that's abit extreme" Believe it or not, the most shots that land on your top are always in such extreme angles that they should bounce, and you should panic if one shot like that happens. Regardless, the point being is that the chance you'll get shot on the top armor are miniscule, and you should try your best to avoid being shot there.
-###Sides and rear should have less ductility than the front.
+### Sides and rear should have less ductility than the front.
 You should always be facing your front, which, by now, should have a fuckton of armor, at the enemy and never let him get your sides. You just gotta armor the sides to resist explosions and the occasional glancing shot(Excluding the rear), same for the rear. If your enemy succeeds in getting to your sides or rear to get a clean shot, then good job, you didn't maneuver enough.
-###Your "structural" components don't need as much weight as you think
+### Your "structural" components don't need as much weight as you think
 I've heard of people weighing their bases 10k and turret bases 2x of the gun weight and i think to myself "what the fuck?". The thing is, you don't need so much! All you need is usually 4t base in the most extreme situation for a 40t tank, and 1/5th of the gun's weight as your turret base. Yes, it sounds insane, but if you add some advanced ballsockets, you'll be juuuuuuust fiiiiiine. This isn't much of an armoring tip, but it helps people get to their desired tonnage easier.
-###Never armor your trackguards - Tanks only.
+### Never armor your trackguards - Tanks only.
 If he wants to shoot your tracks, he'll do it with his god damn cannon. That extra 5-10mm you put on your trackguards won't save you from that, only from building your tank properly. Enough said.
-###Don't armor details, no one shoots those.
-##In general, what should be going through your mind when you armor is this: "Will armoring this protect my acf components and/or my pod?"
+### Don't armor details, no one shoots those.
+## In general, what should be going through your mind when you armor is this: "Will armoring this protect my acf components and/or my pod?"
 
-##Appropriate armor for tonnage classes:
+## Appropriate armor for tonnage classes:
 10t: Enough to resist a bunch of 50mm cannon shots (120-140 effective)
 Enough to resist 75mm shot(s) (160+ effective with lower ductility to help you out)
 
@@ -66,4 +66,4 @@ Enough to resist 140mm shot(s) (320+ eff)
 
 ## Questions? visit the [Intermediate Armour tutorial](Intermediate-Armour), or read the [FAQ](Armour-FAQ).
 ## You know how to make ACF armour.  Now learn how to defeat it!  go to [Basic Weaponry](Basic-Weaponry)
-#And don't forget, Gmod tonnage =/= RL tonnage. Sure, the Abrams may be 60something tons, but in gmod it doesn't work that way.
+# And don't forget, Gmod tonnage =/= RL tonnage. Sure, the Abrams may be 60something tons, but in gmod it doesn't work that way.
