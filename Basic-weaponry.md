@@ -1,4 +1,4 @@
-##Guns And Vehicles
+## Guns And Vehicles
 
 Most vehicles have different roles in the complex, evolving battlefield.  Infantry need to be transported in APCs.  Aircraft can destroy tanks, but tanks can destroy antiarcraft guns, which can destroy aircraft.  Light tanks can zoom along for long periods, on hit and run missions which paralyze slower vehicles and take the initiative; yet a slow, lumbering heavy tank destroyer can blast one to shreds with one shot.  So the proper choice of weapon depends on your intended target.
 
@@ -14,16 +14,16 @@ Antiaircraft vehicles, APCs, IFVs, and dedicated urban combat/antimech vehicles 
 
 Aircraft often rely on a combination of a quick-firing armament for strafing light targets and the top armor of heavier targets, and a low-velocity round with a lot of explosive and penetrative punch to pick off tanks and heavy vehicles.  The fast-firing armament of such a vehicle is also useful for defense against other aircraft.  They are immune to infantry because of their speed and range, and therefore do not need a dedicated anti-infantry weapon.
 
-#Types of weapons
-##Cannon
+# Types of weapons
+## Cannon
 The cannon fires a small, high velocity shell far and accurately. Used on contraptions that want to penetrate stuff.
-##Auto-loader
+## Auto-loader
 The auto-loader is basically a cannon with 4-6 shells chambered. Once the shells are fired with the increased fire-rate, one must wait for a really, really long reload period.
-##Machine Gun
+## Machine Gun
 The MG fires a lot of tiny, weak bullets that hurt stuff. It is recommended to install these on almost everything, even if it's the weakest caliber, to provide yourself anti-infantry capabilities, exploiting weak spots, firing into gaps created by destroying armor and for a tiny damage boost.  
-##Heavy Machine Gun
+## Heavy Machine Gun
 The heavy machine gun fires larger rounds with more explosive filler than the regular machine gun.  These can be seen as "lightweight autocannons" sacrificing muzzle velocity for size and weight.  They are useful for knocking out wheels, tracks, infantry, and soft targets.
-##Autocannon
+## Autocannon
 The "older brother" of the heavy machine gun, autocannons fire at a steady rate, with higher penetration and damage.  They are good for firing at aircraft and light vehicles.  The heavier autocannons, despite firing slower, do a surprisingly good amount of damage for their weight.
-##Howitzer
+## Howitzer
 These are used primarily for firing large shells relatively accurately at longer ranges.  They're more accurate than mortars, but less so than tank cannons or short cannons.  They can carry a good HE payload and have a modest muzzle velocity.
