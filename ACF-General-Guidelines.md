@@ -36,6 +36,8 @@ For NON camera control vehicles, you can use any seat model in the vehicle as th
 
 -Keep your vehicle's design reasonable, don't make a tank with an unarmored turret, or a 50 ton fighter jet, things like that.
 
+-The Pancake rule: Your tank hull can’t be lower than 36 units tall unless it is considered a tankette (below 15t)
+
 -Use a reasonable amount of physical components. Invest time in weld-parenting (parenting physical armor), and don't really use more than 12 total wheels. Wheels are the laggiest part of a tank.
 
 **The following rules apply to all vehicles of any type**
