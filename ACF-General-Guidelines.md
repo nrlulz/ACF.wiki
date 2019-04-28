@@ -42,7 +42,6 @@ For NON camera control vehicles, you can use any seat model in the vehicle as th
 
 **The following rules apply to all vehicles of any type**
 
--The IZK clan is not permitted in ACF. They are hostile and toxic to the community. Ilya is totally blacklisted.
 
 
 
