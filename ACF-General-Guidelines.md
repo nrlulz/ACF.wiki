@@ -42,8 +42,6 @@ For NON camera control vehicles, you can use any seat model in the vehicle as th
 
 -Don't make a tank that is prop drawn in any way.
 
--Don't abuse e2 so you can reset health when taking damage.
-
 -Don't prop draw critical components such as guns, ammo, engines, gearboxes, chairs, e2's, and wire components.
 
 -Don't visual clip wheels.
