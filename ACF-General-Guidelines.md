@@ -37,9 +37,13 @@ For NON camera control vehicles, you can use any seat model in the vehicle as th
 -Use a reasonable amount of physical components. Invest time in weld-parenting (parenting physical armor), and don't really use more than 12 total wheels. Wheels are the laggiest part of a tank.
 
 **The following rules apply to all vehicles of any type**
+
 -Don't make a tank that is prop drawn in any way.
+
 -Don't abuse e2 so you can reset health when taking damage.
+
 -Don't prop draw critical components such as guns, ammo, engines, gearboxes, chairs, e2's, and wire components.
+
 -Don't visual clip wheels.
 
 
