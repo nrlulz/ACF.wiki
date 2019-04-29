@@ -43,6 +43,8 @@ For NON camera control vehicles, you can use any seat model in the vehicle as th
 
 -all apply force engines are illegal "except aircraft"
 
+-no unkillable vehicles "obviously"
+
 
 
 ### Combat:
