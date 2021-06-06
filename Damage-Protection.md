@@ -1,8 +1,8 @@
 Damage Protection (aka DP) gives servers the ability to decide who gets to damage props using ACF (an admin panel is included to help with this). 
 
 DP is disabled by default and will not appear unless enabled in the user configuration.  You can do this with the following steps:
-* Open your ACF addon folder and go to the 'lua/acf/shared/' folder.
-* Find and open the acf_userconfig_example.lua file.
+* Open your ACF addon folder and go to the 'lua/autorun/' folder.
+* Find and open the acf_globals.lua file.
 * This file contains instructions on how to customize ACF's settings.
 * Follow the instructions in that file, and make sure "ACF.EnableDefaultDP = true" is included in your new user settings file.
 * DP will be enabled the next time your server is started or map is changed.
