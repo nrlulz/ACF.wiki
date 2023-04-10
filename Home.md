@@ -44,7 +44,7 @@ Having trouble with armour?  Look here to find answers to frequent problems and 
 Covers basic ammo creation, linking, wiring, activation of ammo. It should also use specific examples for the user to follow along with.
 
 **Intermediate article on weapons**
-Covers pros/cons/differences/roles for weapon types and ammo types, tracers, colored tracers, ballistics (drop, drag, dead-on vs angled impacts, ricochets), refilling
+Covers pros/cons/differences/roles for weapon types and ammo types, tracers, colored tracers, ballistics (drop, drag, dead-on vs angled impacts, ricochets), refilling.
 
 **Weapon FAQ**
 Covers weapon not firing, refill not working, why bullets don't fly fast...
